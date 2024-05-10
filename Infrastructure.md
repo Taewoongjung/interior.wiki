@@ -1,6 +1,6 @@
 # 최종
 
-<img width="558" alt="image" src="https://github.com/Taewoongjung/interior/assets/70272679/f8339733-638c-46b7-85cc-53bd4d634fc0">
+<img width="901" alt="image" src="https://github.com/Taewoongjung/interior/assets/70272679/40d8bee9-bae3-4426-a7de-d986d8168185">
 
 <br/><br/>
 <hr/>
